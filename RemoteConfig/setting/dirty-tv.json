@@ -1,0 +1,11 @@
+{
+  "settings": [
+    {
+      "name": "pref_color_card_dflt"
+    },
+    {
+      "name": "pref_color_search_bn",
+      "value": "#99692c"
+    }
+  ]
+}
